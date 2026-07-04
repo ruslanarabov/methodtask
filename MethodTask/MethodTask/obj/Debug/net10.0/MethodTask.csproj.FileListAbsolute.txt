@@ -1,0 +1,14 @@
+/Users/macbook/Desktop/HomeWork4july/MethodTask/MethodTask/bin/Debug/net10.0/MethodTask
+/Users/macbook/Desktop/HomeWork4july/MethodTask/MethodTask/bin/Debug/net10.0/MethodTask.deps.json
+/Users/macbook/Desktop/HomeWork4july/MethodTask/MethodTask/bin/Debug/net10.0/MethodTask.runtimeconfig.json
+/Users/macbook/Desktop/HomeWork4july/MethodTask/MethodTask/bin/Debug/net10.0/MethodTask.dll
+/Users/macbook/Desktop/HomeWork4july/MethodTask/MethodTask/bin/Debug/net10.0/MethodTask.pdb
+/Users/macbook/Desktop/HomeWork4july/MethodTask/MethodTask/obj/Debug/net10.0/MethodTask.GeneratedMSBuildEditorConfig.editorconfig
+/Users/macbook/Desktop/HomeWork4july/MethodTask/MethodTask/obj/Debug/net10.0/MethodTask.AssemblyInfoInputs.cache
+/Users/macbook/Desktop/HomeWork4july/MethodTask/MethodTask/obj/Debug/net10.0/MethodTask.AssemblyInfo.cs
+/Users/macbook/Desktop/HomeWork4july/MethodTask/MethodTask/obj/Debug/net10.0/MethodTask.csproj.CoreCompileInputs.cache
+/Users/macbook/Desktop/HomeWork4july/MethodTask/MethodTask/obj/Debug/net10.0/MethodTask.dll
+/Users/macbook/Desktop/HomeWork4july/MethodTask/MethodTask/obj/Debug/net10.0/refint/MethodTask.dll
+/Users/macbook/Desktop/HomeWork4july/MethodTask/MethodTask/obj/Debug/net10.0/MethodTask.pdb
+/Users/macbook/Desktop/HomeWork4july/MethodTask/MethodTask/obj/Debug/net10.0/MethodTask.genruntimeconfig.cache
+/Users/macbook/Desktop/HomeWork4july/MethodTask/MethodTask/obj/Debug/net10.0/ref/MethodTask.dll
