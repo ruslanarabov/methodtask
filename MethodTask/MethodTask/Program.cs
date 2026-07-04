@@ -59,19 +59,18 @@
 // 4. Orta
 // Parametr olaraq int[] qəbul edən və massivdəki ikinci ən böyük elementi return edən
 // metod yazın. Sort() istifadə etməyin.
-// int SecondBigNum(int[] nums)
-// {
-//    int max = int.MinValue;
-//    int min = int.MaxValue;
-//    foreach (var numbers in nums)
-//    {
-//       if(nums[nums.Length - 1] > max)
-//          max = nums[nums.Length - 1];
-//       if(nums[nums.Length - 1] < min)
-//          min = nums[nums.Length - 1];
-//    }
-//    return min;
-// }
-// Console.WriteLine(SecondBigNum(new []{ 1, 2, 3, 4, 5, 6 }));
+int SecondBigNum(int[] nums)
+{
+   
+   foreach (var numbers in nums)
+   {
+      if(nums[nums.Length - 1] > max)
+         max = nums[nums.Length - 1];
+      if(nums[nums.Length - 1] < min)
+         min = nums[nums.Length - 1];
+   }
+   return min;
+}
+Console.WriteLine(SecondBigNum(new []{ 1, 2, 3, 4, 5, 6 }));
 #endregion
 
