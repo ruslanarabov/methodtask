@@ -12,3 +12,4 @@
 /Users/macbook/Desktop/HomeWork4july/MethodTask/MethodTask/obj/Debug/net10.0/MethodTask.pdb
 /Users/macbook/Desktop/HomeWork4july/MethodTask/MethodTask/obj/Debug/net10.0/MethodTask.genruntimeconfig.cache
 /Users/macbook/Desktop/HomeWork4july/MethodTask/MethodTask/obj/Debug/net10.0/ref/MethodTask.dll
+/Users/macbook/Desktop/HomeWork4july/MethodTask/MethodTask/obj/Debug/net10.0/MethodTask.sourcelink.json

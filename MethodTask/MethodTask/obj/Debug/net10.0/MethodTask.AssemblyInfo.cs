@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MethodTask")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f7cf6e65294df411d0d15bf9a932995c63c49e09")]
 [assembly: System.Reflection.AssemblyProductAttribute("MethodTask")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MethodTask")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
